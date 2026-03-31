@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Dashboard</title>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <h1>Welcome, Wallace and Eugene!</h1>
+  <hr />
+
+  <!-- LAYOUT: Sidebar + Main using a table -->
+  <table width="100%">
+    <tr valign="top">
+
+      <!-- SIDEBAR -->
+      <td width="20%">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="#">Dashboard</a></li>
+          <li><a href="#">Profile</a></li>
+          <li><a href="#">Courses</a></li>
+          <li><a href="#">Grades</a></li>
+        </ul>
+      </td>
+
+      <!-- MAIN CONTENT -->
+      <td width="80%">
+
+        <!-- ANNOUNCEMENTS TABLE -->
+        <h2>Announcements</h2>
+        <table border="1" cellpadding="8" cellspacing="0" width="100%">
+          <tr>
+            <th>Title</th>
+            <th>Date</th>
+            <th>Description</th>
+          </tr>
+          <tr>
+            <td>Exam Schedule Released</td>
+            <td>March 15, 2026</td>
+            <td>The final exam timetable has been posted on the notice board.</td>
+          </tr>
+          <tr>
+            <td>Library Hours Extended</td>
+            <td>March 16, 2026</td>
+            <td>The library will now be open until 10 PM on weekdays.</td>
+          </tr>
+          <tr>
+            <td>Sports Day Registration</td>
+            <td>March 17, 2026</td>
+            <td>Students interested in Sports Day should register by March 22.</td>
+          </tr>
+          <tr>
+            <td>Scholarship Applications Open</td>
+            <td>March 18, 2026</td>
+            <td>Applications for the 2026 merit scholarship are now open.</td>
+          </tr>
+        </table>
+
+        <br />
+
+        <!-- UPCOMING ASSIGNMENTS TABLE -->
+        <h2>Upcoming Assignments</h2>
+        <table border="1" cellpadding="8" cellspacing="0" width="100%">
+          <tr>
+            <th>Subject</th>
+            <th>Due Date</th>
+            <th>Status</th>
+          </tr>
+          <tr>
+            <td>Mathematics</td>
+            <td>March 20, 2026</td>
+            <td>Pending</td>
+          </tr>
+          <tr>
+            <td>English Literature</td>
+            <td>March 22, 2026</td>
+            <td>In Progress</td>
+          </tr>
+          <tr>
+            <td>Computer Science</td>
+            <td>March 25, 2026</td>
+            <td>Not Started</td>
+          </tr>
+          <tr>
+            <td>Biology</td>
+            <td>March 28, 2026</td>
+            <td>Completed</td>
+          </tr>
+        </table>
+
+        <br />
+
+        <!-- SUBMIT ASSIGNMENT FORM -->
+        <h2>Submit Assignment</h2>
+        <form>
+          <label for="subject">Subject:</label><br />
+          <select id="subject" name="subject">
+            <option value="">-- Select Subject --</option>
+            <option value="math">Mathematics</option>
+            <option value="english">English Literature</option>
+            <option value="cs">Computer Science</option>
+            <option value="bio">Biology</option>
+          </select>
+          <br /><br />
+
+          <label for="assignment_name">Assignment Name:</label><br />
+          <input type="text" id="assignment_name" name="assignment_name" placeholder="Enter assignment name" size="40" />
+          <br /><br />
+
+          <label for="file_upload">Upload File:</label><br />
+          <input type="file" id="file_upload" name="file_upload" />
+          <br /><br />
+
+          <input type="submit" value="Submit Assignment" />
+        </form>
+
+      </td>
+    </tr>
+  </table>
+
+  <hr />
+  <p>&copy; 2026 Student Portal. All rights reserved.</p>
+
+</body>
+</html>
