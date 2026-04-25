@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Library Dashboard</title>
+      <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+
+    <div class="sidebar">
+      <ul>
+        <li class="active">Dashboard</li>
+        <li>Books</li>
+        <li>Members</li>
+      </ul>
+    </div>
+
+    <div class="header">
+      <h2>Library Dashboard</h2>
+      <div class="dropdown">
+        Profile
+        <div class="dropdown-menu">
+          <div>Settings</div>
+          <div>Logout</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="main">
+
+      <!-- BOOK CARDS -->
+      <div class="clearfix">
+        <div class="card">Book 1</div>
+        <div class="card">Book 2</div>
+        <div class="card">Book 3</div>
+        <div class="card">Book 4</div>
+        <div class="card">Book 5</div>
+        <div class="card">Book 6</div>
+      </div>
+
+      <!-- FORM -->
+      <form>
+        <h3>Add New Book</h3>
+        <label>Title</label>
+        <input type="text" required>
+
+        <label>Author</label>
+        <input type="text" required>
+
+        <label>Category</label>
+        <select required>
+          <option value="">Select</option>
+          <option>Fiction</option>
+          <option>Science</option>
+        </select>
+
+        <label>Description</label>
+        <textarea required></textarea>
+
+        <button class="btn add">Add</button>
+        <button class="btn cancel" type="reset">Cancel</button>
+      </form>
+
+      <!-- TABLE -->
+      <table>
+        <tr><th>Book</th><th>User</th></tr>
+        <tr><td>Book 1</td><td>John</td></tr>
+        <tr><td>Book 2</td><td>Jane</td></tr>
+      </table>
+
+      <a href="#modal" class="btn checkout">Check Out Book</a>
+
+    </div>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <h3>Check Out Book</h3>
+        <form>
+          <input type="text" placeholder="Book Name" required>
+          <input type="text" placeholder="User Name" required>
+          <button class="btn checkout">Submit</button>
+          <a href="#" class="btn cancel">Close</a>
+        </form>
+      </div>
+    </div>
+
+</body>
+</html>

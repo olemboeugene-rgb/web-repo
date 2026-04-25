@@ -1,0 +1,123 @@
+/* RESET */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+
+/* SIDEBAR */
+.sidebar {
+  position: fixed;
+  width: 220px;
+  height: 100%;
+  background: #2c3e50;
+  color: white;
+  z-index: 3;
+}
+.sidebar ul { list-style: none; }
+.sidebar li { padding: 15px; cursor: pointer; }
+.sidebar li:first-child { background: #1abc9c; }
+.sidebar li:hover:not(.active) { background: #34495e; }
+.sidebar li::before { content: "📚 "; }
+
+/* HEADER */
+.header {
+  margin-left: 220px;
+  background: #ecf0f1;
+  padding: 15px;
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+}
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background: white;
+  border: 1px solid #ccc;
+}
+.dropdown:hover .dropdown-menu { display: block; }
+
+/* MAIN */
+.main {
+  margin-left: 220px;
+  padding: 20px;
+}
+
+/* BOOK CARDS */
+.card {
+  width: 30%;
+  float: left;
+  margin: 1%;
+  padding: 15px;
+  background: #fff;
+  border: 1px solid #ccc;
+  display: inline-block;
+  position: relative;
+}
+.card:hover { transform: scale(1.02); }
+.card::before {
+  content: "●";
+  color: green;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.card:empty {
+  border: 2px dashed #aaa;
+}
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* FORM */
+form { margin-top: 30px; }
+label::after { content: " *"; color: red; }
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+}
+input:focus { border: 2px solid #3498db; }
+input:valid { border: 2px solid green; }
+input:invalid { border: 2px solid red; }
+
+/* BUTTONS */
+.btn {
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+}
+.add { background: #2ecc71; }
+.cancel { background: #e74c3c; }
+.checkout { background: #3498db; }
+.btn:hover { opacity: 0.8; }
+.btn:active { transform: scale(0.95); }
+
+/* TABLE */
+table {
+  width: 100%;
+  margin-top: 30px;
+  border-collapse: collapse;
+}
+th, td { padding: 10px; border: 1px solid #ccc; }
+tr:first-child { background: #bdc3c7; }
+tr:nth-child(even) { background: #f9f9f9; }
+
+/* MODAL */
+.modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  z-index: 5;
+}
+.modal:target { display: block; }
+.modal-content {
+  background: white;
+  width: 300px;
+  margin: 100px auto;
+  padding: 20px;
+}
